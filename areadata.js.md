@@ -11,7 +11,7 @@ The following article will outline the properties can (and somethimes must) be a
 
 ## data
 
-**data** contains the information displayed when an area is entered.
+**data** contains the information displayed when an area is entered by the player.
 
 ```javascript
 data: {
@@ -37,7 +37,7 @@ data: {
 
 In Antorax, we refer to the single image containing every tile for an area as a **tileset**, and how this looks ingame as the **tilemap** or the **ingame map**.
 
-There is a separate tileset for each area. When you move to a new area, the previous tileset is unloaded and the new one is loaded in. This sometimes results in a lot of overlap between tilesetss (e.g: The Nilbog and Eaglecrest Logging Camp both contain the same grass and water tile images), however this is most efficient for making the 
+We use a separate tileset for each area. When you move to a new area, the previous tileset is unloaded and the new one is loaded in. This sometimes results in a lot of overlap between tilesets (e.g: The Nilbog and Eaglecrest Logging Camp both contain the same grass and water tile images), however this is most efficient for making the tilemaps for each area.
 
 For making an area's tileset, I use:
 * [make8bitart](https://make8bitart.com) for drawing the tiles
@@ -48,7 +48,7 @@ When you export your tiled tilemap, you are given a javascript file. The "data" 
 
 A tile is represented as a number. 1 is the first tile in the tilemap, 2 is the second (reading like a book), and so on. This is how areadata expects the tiles as well for the properties below.
 
-Note that 60x60 sections of whitespace and transparency in the tileset are their own tiles as well.
+_Note that 60x60 sections of whitespace and transparency in the tileset are their own tiles as well._
 
 ```javascript
 // example mapData
@@ -70,9 +70,9 @@ mapData: {
 * **rows** is the number of rows in the tilemap.
 * **tsize** is the size of every tile. In Antorax we use 60px*60px tiles. Larger tiles are broken up into smaller ones of this size, and each referred to separately (see later).
 * **tilesPerRow** is the maximum number of tiles per row on the tileset. So if the tileset was 660px in width, this value would be 11 (because the maximum number of tiles per row is 660 / 60).
-* **layers** is an array of arrays, where each of those arrays contains all of the tiles of the tilemap, in order. The zeroth array contains the tiles for the zeroth layer; the first array contains the tiles for the first layer; and so on. Currently we just use one layer of tiles for the tilemap.
+* **layers** is an array of arrays, where each of those arrays contains all of the tiles of the tilemap, in order. The 0th array contains the tiles for the 0th layer; the 1st array contains the tiles for the 1 lstayer; and so on. Currently we just use 1 layer of tiles for the tilemap.
 
-If your tilemap isn't working in game, it is likely due to one of the above values being incorrectly set.
+_If your tilemap isn't working in game, it is likely due to one of the above values being incorrectly set._
 
 #### Optional properties (these properties do not have to exist)
 * **solidTiles** is an array containing the tile numbers that are unpassable (the player's feet cannot walk through them).
@@ -80,7 +80,7 @@ If your tilemap isn't working in game, it is likely due to one of the above valu
 * **mudTiles** is an array containing the tile numbers that act as mud. This currently works the same as waterTiles, except the "Stuck in the mud" debuff is given instead (which mechanically works the same as swimming anyway).
 * **pathTiles** is an array containing the tile numbers that act as paths. This currently does nothing, but will speed up the player by a small amount in the future.
 
-To find any tile number, open the tileset and count as if you are reading a book until you reach the tile you want. Make sure to count 60x60 sections of whitespace/transparency as their own tile, and to treat larger tiles (e.g: 120x120) as their composite tiles (e.g: four 60x60 tiles).
+_To find any tile number, open the tileset and count as if you are reading a book until you reach the tile you want. Make sure to count 60x60 sections of whitespace/transparency as their own tile, and to treat larger tiles (e.g: 120x120) as their composite tiles (e.g: four 60x60 tiles)._
 
 Example solidTiles property:
 
@@ -95,3 +95,64 @@ layers: [
 	[2, 3, 3, 3, 3, 3, 3, 3, 3, 3, 2, 2, 5, 3, 3, 3, 3, 3, 3, 3, 3, 3, 5, 5, 1, 1, 1, 1, 1, 1, 1, 1, 1, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 2, 3, 4, 7, 8, 4, 3, 3, 4, 7, 8, 4, 5, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 2, 3, 3, 3, 3, 3, 3, 4, 7, 8, 4, 3, 5, 2, 2, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 5, 5, 3, 3, 3, 3, 3, 3, 3, 3, 3],
 ],
 ```
+
+## images
+
+**images** is used by the Loader (in main.js) to load in all of the images needed for that area. This property and its daughter "names" and "addresses" properties are **mandatory**.
+
+These images are always unloaded when a new area is gone to by the player. Hence, every image used in a specific area (by NPCs, tileset, enemy projectiles, etc.) should be put into this property.
+
+_The images that remain for all areas (status effect icons, player, player's projectile) are always loaded in and do not need to be put into this property._
+
+```javascript
+images: {
+	names: [
+		"tiles",
+		"innkeeper",
+	],
+	addresses: [
+		"./assets/tilemap/tavern.png",
+		"./assets/npcs/innkeeper.png",
+	],
+},
+```
+
+The **names** property is an array of strings that contain the names of each tiles. This is what is referred to when an item is pulled from the Loader.
+
+_There should be no two images with the same name._
+
+The **addresses** property is an array of strings that contain the address to each tile. This is how the loader knows where the images are.
+
+_The 0th property of names links with the 0th property of addresses, and so on._
+
+## Music
+
+There are a couple of music properties that assign what song is played in this area at daytime and nighttime. These are **mandatory**.
+
+_If you don't have a particular nighttime song, just put it the same as daytime._
+
+```javascript
+song_day: "./assets/music/Pippin-the-Hunchback.mp3",
+song_night: "./assets/music/Pippin-the-Hunchback-night.mp3",
+```
+
+## player
+
+If the player can start/respawn in the area (any checkpoint area - where the player can respawn after death - often a city or town), the coordinates of the position where they respawn at should be specified.
+
+```javascript
+player: {
+	x: 2297,
+	y: 387,
+},
+```
+
+## areaTeleports
+
+## NPCs
+
+## characters
+
+## villagers
+
+## enemies
