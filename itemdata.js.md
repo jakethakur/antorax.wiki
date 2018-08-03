@@ -11,7 +11,7 @@
 | healthRegen: "+x/s" | Changes rate of health regeneration (in health per second). Health is out of 50 at level 1, and increases by 5 per level. | 1/s | Shouldn't normally be above 5/s, as this removes a need for the player to eat. |
 | looting: "+x%" | Changes chance of recieving any item (e.g: unidentified item, gold, quest items) from a corpse. | 50% |  |
 | poison: "+x/ys" | **Weapons only**. Deals bonus damage to the enemy (x) over a time period (y). This ability can stack. E.g: 4/2s deals 2 damage per second for 2 seconds. Ignores defence. | 0/0 |  |
-| reflection: "+x%" | Changes the amount of damage dealt back to enemies when you are attacked, as a percentage of the damage that they deal to you. | 0% |  |
+| reflection: "+x%" | Changes the amount of damage dealt back to enemies when you are attacked, as a percentage of the damage that they deal to you. Doesn't reflect status effects. | 0% |  |
 | stun: "+xs" | **Weapons only**. Sets the amount of time that you stun an enemy for after you attack. When stunned, an enemy cannot move, attack, cast or channel. The enemy continues to regen. | 0s |  |
 | swimSpeed: "+x/s" | Changes player's movement speed **in water**. Measured in pixels per second (one tile = 60 pixels). | 60/s |  |
 | walkSpeed: "+x/s" | Changes player's movement speed **on land**. Measured in pixels per second (one tile = 60 pixels). | 180/s |  |
