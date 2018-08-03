@@ -70,7 +70,7 @@ mapData: {
 * **rows** is the number of rows in the tilemap.
 * **tsize** is the size of every tile. In Antorax we use 60px*60px tiles. Larger tiles are broken up into smaller ones of this size, and each referred to separately (see later).
 * **tilesPerRow** is the maximum number of tiles per row on the tileset. So if the tileset was 660px in width, this value would be 11 (because the maximum number of tiles per row is 660 / 60).
-* **layers** is an array of arrays, where each of those arrays contains all of the tiles of the tilemap, in order. The 0th array contains the tiles for the 0th layer; the 1st array contains the tiles for the 1 lstayer; and so on. Currently we just use 1 layer of tiles for the tilemap.
+* **layers** is an array of arrays, where each of those arrays contains all of the tiles of the tilemap, in order. The 0th array contains the tiles for the 0th layer; the 1st array contains the tiles for the 1st layer; and so on. Currently we just use the 0th layer of tiles for the tilemap. Note that these tiles should be their **daytime** versions - nighttime versions are replaced using the dayTiles and nightTiles arrays (see below).
 
 _If your tilemap isn't working in game, it is likely due to one of the above values being incorrectly set._
 
@@ -79,6 +79,9 @@ _If your tilemap isn't working in game, it is likely due to one of the above val
 * **waterTiles** is an array containing the tile numbers that act as water (slow the player when their feet touch it, and give them the "Swimming" debuff). Only the full water tiles are counted on this - water edge tiles are not generally included in this array.
 * **mudTiles** is an array containing the tile numbers that act as mud. This currently works the same as waterTiles, except the "Stuck in the mud" debuff is given instead (which mechanically works the same as swimming anyway).
 * **pathTiles** is an array containing the tile numbers that act as paths. This currently does nothing, but will speed up the player by a small amount in the future.
+* **dayTiles** and **nightTiles** are arrays that contain the tile number of specific tiles that are changed between daytime and nighttime. Nighttime = 7pm to 7am (based on the user's computer time). The dayTiles array contains tiles that are replaced to the number of the same index in the nightTiles array, if it is night time. They must both be the same length. (see example below)
+
+These properties only work for layer 0. (I might add support for other layers in the future, but at the moment we don't use them).
 
 _To find any tile number, open the tileset and count as if you are reading a book until you reach the tile you want. Make sure to count 60x60 sections of whitespace/transparency as their own tile, and to treat larger tiles (e.g: 120x120) as their composite tiles (e.g: four 60x60 tiles)._
 
@@ -94,6 +97,14 @@ Example layers property:
 layers: [
 	[2, 3, 3, 3, 3, 3, 3, 3, 3, 3, 2, 2, 5, 3, 3, 3, 3, 3, 3, 3, 3, 3, 5, 5, 1, 1, 1, 1, 1, 1, 1, 1, 1, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 2, 3, 4, 7, 8, 4, 3, 3, 4, 7, 8, 4, 5, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 2, 3, 3, 3, 3, 3, 3, 4, 7, 8, 4, 3, 5, 2, 2, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 5, 5, 3, 3, 3, 3, 3, 3, 3, 3, 3],
 ],
+```
+
+Example dayTiles and nightTiles property:
+
+```javascript
+dayTiles: [3, 13, 23],
+nightTiles: [33, 43, 53],
+// when it is nighttime this replaces tile 3 with 33, 13 with 43, etc.
 ```
 
 ## images
