@@ -1,6 +1,6 @@
 ## Item Stats Table
 
-| Javascript | What it does | Base value | Balance comments |
+| Javascript | What it does | Base value for player | Balance comments |
 | --- | --- | --- | --- |
 | damage: "+x" | **Weapons only**. Changes damage dealt from an attack. Can interact with some spells and abilities to decide how strong they are. | 0 |  |
 | defence: "+x" | Reduces damage taken. 1 defence = 1 less damage taken. | 0 |  |
