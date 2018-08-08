@@ -11,9 +11,9 @@
 | focusSpeed: x | **Player archer only**. Increases the speed that the archer can focus their shots. |
 | healthRegen: x | Changes rate of health regeneration (in health per second). |
 | looting: x | **Player only**. Changes chance of recieving any item (e.g: junk item, unidentified item, gold, quest item) from a corpse. Percentage value - maximum 100. |
-| poisonX: x | Deals bonus damage to the enemy (poisonX) over a time period (poisonY). This ability can stack. Ignores defence. |
+| poisonX: x | Deals bonus damage to the enemy (poisonX) over a time period in seconds (poisonY). This ability can stack. Ignores defence. |
 | poisonY: x | See poisonX above. |
 | reflection: x | Changes the amount of damage dealt back to enemies when the character is attacked, as a percentage of the damage that they deal to the character. Doesn't reflect status effects. Percentage value - maximum 100. |
-| stun: "+xs" | Sets the amount of time that the character stuns an enemy for after it attacks. When stunned, an enemy cannot move, attack, cast or channel. The enemy continues to regen. |
-| swimSpeed: "+x/s" | Changes character's movement speed **in water (and mud)**. Measured in pixels per second (one tile = 60 pixels). Often 1/3 of walkSpeed. | 60/s |
-| walkSpeed: "+x/s" | Changes character's movement speed **on land**. Measured in pixels per second (one tile = 60 pixels). | 180/s |  |
+| stun: x | Sets the amount of time (in seconds) that the character stuns an enemy for after it attacks. When stunned, an enemy cannot move, attack, cast or channel. The enemy continues to regen. |
+| swimSpeed: x | Changes character's movement speed **in water (and mud)**. Measured in pixels per second (one tile = 60 pixels). Often 1/3 of walkSpeed. |
+| walkSpeed: x | Changes character's movement speed **on land**. Measured in pixels per second (one tile = 60 pixels). |
