@@ -160,10 +160,102 @@ player: {
 
 ## areaTeleports
 
+**areaTeleports** is an array of objects. Each of those objects contains a different areaTeleport that is loaded in for that area.
+
+An **areaTeleport** is an invisible entity that teleports you to another area when you touch it.
+
+```javascript
+areaTeleports: [
+	{
+		// teleport to logging camp (bridge - west)
+		x: 120,
+		y: 960,
+		width: 120,
+		height: 300,
+		teleportTo: "eaglecrestLoggingCamp",
+		destinationX: 1330,
+		destinationY: 400,
+	},
+],
+```
+
+All of these properties are *mandatory*.
+
+_A code comment is useful to have to make it clear where the teleport is going to and from._
+
+* **x** and **y** are the x and y position of the areaTeleport.
+* **width** and **height** are the width and height of the areaTeleport. Note that this extends the teleport **upwards** from its x position and **leftwards** from its y position.
+* **teleportTo** is the name of the object in areadata.js of the area that you want to teleport to. Examples are "nilbog", "tutorial" and "eaglecrestLoggingCamp".
+* **destinationX** and **destinationY** are the coordinates of where the player is teleported to in the destination.
+
+_areaTeleports that are situated at the end of an area's tilemap are often slightly offscreen, so happen as the player begins to walk offscreen._
+
 ## NPCs
+
+**NPCs** is an array of objects. Each of those objects contains a different NPC that is loaded in for that area.
+
+Currently, NPCs includes:
+* quest NPCs
+* merchants
+* combinations of the two
+
+In the future, it will likely also include:
+* identifiers
+* villagers
+* combinations of all of these
+
+```javascript
+NPCs: [
+	{
+		x: 2080,
+		y: 290,
+		image: "driver",
+		name: "Cart Driver",
+		level: 10,
+		stats: {
+			maxHealth: 100,
+			defence: 1,
+		},
+		quests: [
+			{
+				quest: Quests.eaglecrestLoggingCamp[0], 
+				role: "start"
+			},
+		],
+		sold: [
+			Items.sword[2],
+			Items.staff[2],
+			Items.bow[2],
+		],
+		chat: {
+			questProgress: "Good luck with your adventures!",
+			questComplete: "I hope your quests are going well!",
+			inventoryFull: "You have no space to hold this. Empty your bags a bit and come back.",
+
+			shopGreeting: "Would you like to buy anything?",
+			shopLeave: "Come back some time.",
+		}
+	},
+```
+
+#### General properties
+* **x** and **y** are the x and y position of the NPC.
+* **image** is the name of the image of the NPC, as specified in the **images** section of areadata.js.
+* **name** is the name of the NPC, which appears in any dialogue with them in the DOM.
+* **level** is the level of the NPC. It currently does nothing, but should still be specified.
+
+#### Stats
+These currently do nothing, however will come into play in the future when we add sieges to villages.
+For a list of stats, please see [this wiki page](https://github.com/jakethakur22/antorax/wiki/List-of-charater-stats).
 
 ## characters
 
 ## villagers
+
+This is currently in development, so nothing has yet been finalised.
+
+## identifiers
+
+## dummies
 
 ## enemies
