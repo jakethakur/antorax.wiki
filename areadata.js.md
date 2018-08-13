@@ -7,7 +7,7 @@ Examples of areas are:
 * Eaglecrest Logging Camp
 * The Nilbog
 
-The following article will outline the properties can (and somethimes must) be assigned to an area's object.
+This page will outline the properties can (and sometimes must) be assigned to an area's object.
 
 ## data
 
