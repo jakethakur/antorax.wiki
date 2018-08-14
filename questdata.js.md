@@ -66,6 +66,8 @@ The array that is returned contains true or false for each of the objectives. To
 
 The turn-in objective does not have a boolean value in this array. Instead, the last value in this array contains true or false depending on if all of the quest objectives have been completed or not. This is calculated by the **isCompleted()** global function that is in questdata.js.
 
+_Note that this is called by main.js, so any parts of Antorax code may be interacted with in this function._
+
 ```javascript
 isCompleted: function() {
 	let completed = [];
@@ -105,8 +107,58 @@ questRequirement: "Learning to Fish I",
 
 ## startRewards and rewards
 
-TBD
+**startRewards** and **rewards** are objects that contain information about rewards given to the player for doing the quest. They both follow the same structure of how they contain the information about the rewards given.
+
+**startRewards** is an **optional** property that contains the rewards given to the player as soon as they accept the quest. It is shown in the quest start DOM.
+
+**rewards** is a **mandatory** property that contains the rewards given to the player when they finish the quest. It is shown in the quest start and quest finish DOMs.
+
+```javascript
+startRewards: {
+	items: [
+		Items.currency[2],
+	],
+	itemQuantities: [
+		3,
+	],
+},
+			
+rewards: {
+	xp: 10,
+	items: [
+		Items.currency[2],
+		Items.boots[2],
+	],
+	itemQuantities: [
+		5,
+		1,
+	],
+	reputation: {
+		eaglecrestLoggingCamp: 6,
+	},
+},
+```
+
+All of the properties of the objects are mandatory, though it is strongly recommended that you include at least a small XP reward for all quests in **rewards**.
+
+* **xp** is the amount of XP to be given.
+* **items** is an array containing each reward to be given, as a reference to their itemdata.js item. Any rewards that aren't XP or status effects are in itemdata.js.
+* **itemQuantities** is an array that contains the quantity of their respective item in the **items** array to be given. This array should always be the same length as **items**.
+* **reputation** is an object where each of the keys contains a reputation name, with the property being the amount of reputation to be gained (or negative for lost). This is not shown in quest start or quest finish DOMs, but is announced in chat when you finish the quest instead.
 
 ## onQuestStart
 
-TBD
+**onQuestStart** is an **optional** function that is called when the quest is started.
+
+This might contain code to begin a cutscene, area change, enemy spawn, etc.
+
+_Note that this is called by main.js, so any parts of Antorax code may be interacted with in this function._
+
+```javascript
+onQuestStart: function() {
+	Dom.chat.insert("Some additional chat.", 0);
+	Game.enemies.push({
+		// enemy to be spawned
+	}
+},
+```
