@@ -72,6 +72,7 @@ _Note that this is called by main.js, so any parts of Antorax code may be intera
 isCompleted: function() {
 	let completed = [];
 
+	// true or falses for each objective (apart from the turn-in objective)
 	completed.push(Dom.inventory.check(2, "sword") || Dom.inventory.check(2, "staff") || Dom.inventory.check(2, "bow")); // can be edited
 	// more completed.push(boolean)s can be added below this if necessary - make sure there is one per objective (apart from turn-in)!
 				
