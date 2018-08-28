@@ -94,11 +94,9 @@ TBD
 
 **howToStart** is a string that is shown on the possible quests section of the quest log, outlining to the player the requirements of starting the quest and how to do so (who to speak to). This is just cosmetic - the properties described below this are used to code the requirements themselves. This is **mandatory**.
 
-**levelRequirement** is an **optional** integer property that contains the level the player has to be to start the quest.
+**levelRequirement** is a **mandatory** integer property that contains the level the player has to be to start the quest.
 
-**questRequirement** is an **optional** string property that contains the **name** of a quest that is required to start this quest. In the future, this will probably be expanded to be an array of strings instead (so multiple quests can be required to start a certain other one).
-
-The latter two properties are **optional**.
+**questRequirements** is a **mandatory** array of strings, where each element is the **name** of a quest that is required to have been completed to start this quest. If there aren't any quests required, just set it to an empty array.
 
 ```javascript
 howToStart: "Speak to <strong>Fisherman name</strong> at the Fisher's Valley.",
