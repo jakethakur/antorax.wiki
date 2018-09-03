@@ -23,11 +23,11 @@ quest: "To the Logging Camp",
 
 ## NPC information
 
-**startName** contains the name of the NPC that starts the quest, displayed in the quest start DOM. **This is redundant and will likely be removed in the near future.**
+**startName** contains the name of the NPC that starts the quest, displayed in the quest start DOM.
 
 **startChat** contains the text that is said by the starting NPC when the player begins the quest, displayed in the quest start DOM.
 
-**finishName** contains the name of the NPC that finishes the quest, displayed in the quest finish DOM. **This is redundant and will likely be removed in the near future.**
+**finishName** contains the name of the NPC that finishes the quest, displayed in the quest finish DOM.
 
 **finishChat** contains the text that is said by the end NPC when the player finishes the quest, displayed in the quest finish DOM.
 
@@ -145,19 +145,19 @@ All of the properties of the objects are mandatory, though it is strongly recomm
 * **itemQuantities** is an array that contains the quantity of their respective item in the **items** array to be given. This array should always be the same length as **items**.
 * **reputation** is an object where each of the keys contains a reputation name, with the property being the amount of reputation to be gained (or negative for lost). This is not shown in quest start or quest finish DOMs, but is announced in chat when you finish the quest instead.
 
-## onQuestStart
+## onQuestStart and onQuestFinish
 
-**onQuestStart** is an **optional** function that is called when the quest is started.
+**onQuestStart** is an **optional** function that is called when the quest is started. **onQuestFinish** is the same, but just called when the quest is finished.
 
 This might contain code to begin a cutscene, area change, enemy spawn, etc.
 
-_Note that this is called by main.js, so any parts of Antorax code may be interacted with in this function._
+_Note that these are called by dom.js, so most (but not all) parts of Antorax code may be interacted with in this function._
 
 ```javascript
 onQuestStart: function() {
 	Dom.chat.insert("Some additional chat.", 0);
 	Game.enemies.push({
 		// enemy to be spawned
-	}
+	};
 },
 ```
