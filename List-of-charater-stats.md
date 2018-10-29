@@ -2,7 +2,7 @@
 
 | Javascript | What it does | Player default |
 | --- | --- | --- |
-| damage: x | Changes damage dealt from an attack. Can interact with some spells and abilities to decide how strong they are. | |
+| damage: x | Changes damage dealt from an attack. Can interact with some spells and abilities to affect how strong they are. | |
 | maxHealth: x | Changes character maximum health. Generally 50 is the level 1 maximum health, and this increases by 5 for every level. Try to keep this consistent with the character's level. | 50 |
 | defence: x | Reduces damage taken. 1 defence = 0.1 less damage taken. | |
 | reloadTime: x | Time between attacks in seconds. For the player, this is counted from when the player finishes channeling their attack. | |
