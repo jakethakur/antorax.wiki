@@ -38,7 +38,7 @@ Dom.mail.give(
     "NPC name displayed",
     "NPC name in camelCase (used for finding image)",
     "quest.start",
-    [quest to be started],
+    ["quest area in camelCase", id],
     [{item: to be given when mail is closed, quantity: optional}],
 );
 ```
