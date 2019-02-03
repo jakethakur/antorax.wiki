@@ -9,6 +9,7 @@ Player is always 120px. This is the average height in Antorax.
 ## Human
 
 110px-125px
+
 Generally average in height.
 
 | Character Name | Gender | Subspecies | Height (px) |
@@ -26,6 +27,7 @@ Generally average in height.
 ## Orc
 
 110px-119px
+
 Generally sightly shorter than average.
 
 | Character Name | Gender | Subspecies | Height (px) |
@@ -36,6 +38,7 @@ Generally sightly shorter than average.
 ## Elf
 
 127px-128px
+
 Generally sightly taller than average.
 
 | Character Name | Gender | Subspecies | Height (px) |
@@ -46,6 +49,7 @@ Generally sightly taller than average.
 ## Dwarf
 
 90px-
+
 Generally much shorter than average.
 
 | Character Name | Gender | Subspecies | Height (px) |
@@ -55,15 +59,17 @@ Generally much shorter than average.
 ## Cyclops
 
 133px-
+
 Generally much taller than average.
 
 | Character Name | Gender | Subspecies | Height (px) |
 | --- | --- | --- | --- |
-| Galuthel the Trap Mechanic | Female |  | 133 |
+| Galuthel the Trap Mechanic | Female |  | 164 |
 
 ## Goblin
 
-90px
+87px-98px
+
 Generally much shorter than average.
 
 | Character Name | Gender | Subspecies | Height (px) |
