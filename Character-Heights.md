@@ -23,6 +23,7 @@ Generally average in height.
 | Fisherman Tobenam | Male |  | 125 |
 | The King | Male |  | 125 |
 | The Tattered Knight | Male |  | 120 |
+| Eaglecrest Guards |  |  | 123 |
 
 ## Orc
 
@@ -58,7 +59,7 @@ Generally much shorter than average.
 
 ## Cyclops
 
-133px-
+164px-
 
 Generally much taller than average.
 
