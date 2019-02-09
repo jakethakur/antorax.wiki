@@ -24,6 +24,7 @@ Generally average in height.
 | The King | Male |  | 125 |
 | The Tattered Knight | Male |  | 120 |
 | Eaglecrest Guards |  |  | 123 |
+| Eaglecrest Banker | Male |  | 121 |
 
 ## Orc
 
@@ -35,10 +36,11 @@ Generally sightly shorter than average.
 | --- | --- | --- | --- |
 | Cart Driver | Male | Darkgreen | 100 |
 | Ciarra Darkbrew | Female | Orange | 119 |
+| Eaglecrest Banker | Female |  | 116 |
 
 ## Elf
 
-127px-128px
+126px-128px
 
 Generally sightly taller than average.
 
@@ -46,16 +48,18 @@ Generally sightly taller than average.
 | --- | --- | --- | --- |
 | Soul Healer Nalaa | Female |  | 127 |
 | Cart Driver Alaran | Male |  | 128 |
+| Eaglecrest Banker | Female |  | 126 |
 
 ## Dwarf
 
-90px-
+90px-98px
 
 Generally much shorter than average.
 
 | Character Name | Gender | Subspecies | Height (px) |
 | --- | --- | --- | --- |
 | Gregor Goldenbrew | Male |  | 90 |
+| Eaglecrest Banker | Male |  | 98 |
 
 ## Cyclops
 
