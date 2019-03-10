@@ -25,6 +25,7 @@ Generally average in height.
 | The Tattered Knight | Male |  | 120 |
 | Eaglecrest Guards |  |  | 123 |
 | Eaglecrest Banker | Male |  | 121 |
+| Mask Salesman | Male | Undead | 118 |
 
 ## Orc
 
