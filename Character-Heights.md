@@ -26,7 +26,7 @@ Generally average in height.
 | Eaglecrest Guards |  |  | 123 |
 | Eaglecrest Banker | Male |  | 121 |
 | Mask Salesman | Male | Undead | 118 |
-| Identifier Hranatha | Male |  | 124 |
+| Identifier Hranatha | Female |  | 124 |
 
 ## Orc
 
