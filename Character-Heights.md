@@ -26,6 +26,7 @@ Generally average in height.
 | Eaglecrest Guards |  |  | 123 |
 | Eaglecrest Banker | Male |  | 121 |
 | Mask Salesman | Male | Undead | 118 |
+| Identifier Hranatha | Male |  | 124 |
 
 ## Orc
 
@@ -74,9 +75,9 @@ Generally much taller than average.
 
 ## Goblin
 
-87px-98px
+Nilbog: 87px-98px
 
-Generally much shorter than average.
+Generally much shorter than average. (depends on species)
 
 | Character Name | Gender | Subspecies | Height (px) |
 | --- | --- | --- | --- |
@@ -87,6 +88,7 @@ Generally much shorter than average.
 | Goblin Towerkeeper |  | Nilbog | 95 |
 | Goblin Crusader |  | Nilbog | 98 |
 | The Goblin King | Male | Nilbog | 150 |
+| Item Buyer Nhkghghh | Male | Weirwood | 114 |
 
 ## Training Dummy
 
