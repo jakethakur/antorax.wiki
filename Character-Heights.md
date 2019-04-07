@@ -27,6 +27,7 @@ Generally average in height.
 | Eaglecrest Banker | Male |  | 121 |
 | Mask Salesman | Male | Undead | 118 |
 | Identifier Hranatha | Female |  | 124 |
+| Rhus-Jak | Male | Conjoined | 137 |
 
 ## Orc
 
