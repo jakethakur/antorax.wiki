@@ -52,6 +52,7 @@ Generally sightly taller than average.
 | Soul Healer Nalaa | Female |  | 127 |
 | Cart Driver Alaran | Male |  | 128 |
 | Eaglecrest Banker | Female |  | 126 |
+| Alys Loreworth, Lead Archaeologist | Female |  | 128 |
 
 ## Dwarf
 
