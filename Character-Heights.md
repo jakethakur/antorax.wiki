@@ -64,6 +64,7 @@ Generally much shorter than average.
 | --- | --- | --- | --- |
 | Gregor Goldenbrew | Male |  | 90 |
 | Eaglecrest Banker | Male |  | 98 |
+| Blacksmith | Male |  | 93 |
 
 ## Cyclops
 
