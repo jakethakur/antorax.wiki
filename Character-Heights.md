@@ -56,7 +56,7 @@ Generally sightly taller than average.
 
 ## Dwarf
 
-90px-98px
+87px-98px
 
 Generally much shorter than average.
 
@@ -65,6 +65,8 @@ Generally much shorter than average.
 | Gregor Goldenbrew | Male |  | 90 |
 | Eaglecrest Banker | Male |  | 98 |
 | Blacksmith | Male |  | 93 |
+| Bob Tintop | Female |  | 87 |
+| Torian Tintop | Male |  | 92 |
 
 ## Cyclops
 
