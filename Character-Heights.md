@@ -28,6 +28,9 @@ Generally average in height.
 | Mask Salesman | Male | Undead | 118 |
 | Identifier Hranatha | Female |  | 124 |
 | Rhus-Jak | Male | Conjoined | 137 |
+| Dario Horfern | Male |  | 117 |
+| Logging Camp Feller | Male |  | 122 |
+| Logging Camp Feller | Male |  | 119 |
 
 ## Orc
 
@@ -40,6 +43,7 @@ Generally sightly shorter than average.
 | Cart Driver | Male | Darkgreen | 100 |
 | Ciarra Darkbrew | Female | Orange | 119 |
 | Eaglecrest Banker | Female |  | 116 |
+| Grema Roskin | Female |  | 118 |
 
 ## Elf
 
@@ -53,6 +57,7 @@ Generally sightly taller than average.
 | Cart Driver Alaran | Male |  | 128 |
 | Eaglecrest Banker | Female |  | 126 |
 | Alys Loreworth, Lead Archaeologist | Female |  | 128 |
+| Silvio Starstrike (tavern) | Male |  | 126 |
 
 ## Dwarf
 
