@@ -31,6 +31,10 @@ Generally average in height.
 | Dario Horfern | Male |  | 117 |
 | Logging Camp Feller | Male |  | 122 |
 | Logging Camp Feller | Male |  | 119 |
+| Robert Hendman | Male |  | 120 |
+| Priest Ronson | Female |  | 123 |
+| Priest Sollwyn | Male | Vampire | 124 |
+| Archbishop Lynch | Female |  | 140 |
 
 ## Orc
 
@@ -44,6 +48,7 @@ Generally sightly shorter than average.
 | Ciarra Darkbrew | Female | Orange | 119 |
 | Eaglecrest Banker | Female |  | 116 |
 | Grema Roskin | Female |  | 118 |
+| Priest Mar'Ash | Female |  | 110 |
 
 ## Elf
 
@@ -58,6 +63,7 @@ Generally sightly taller than average.
 | Eaglecrest Banker | Female |  | 126 |
 | Alys Loreworth, Lead Archaeologist | Female |  | 128 |
 | Silvio Starstrike (tavern) | Male |  | 126 |
+| Priest Kemp-Eau | Male | Blue Elf | 127 |
 
 ## Dwarf
 
