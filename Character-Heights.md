@@ -32,9 +32,11 @@ Generally average in height.
 | Logging Camp Feller | Male |  | 122 |
 | Logging Camp Feller | Male |  | 119 |
 | Robert Hendman | Male |  | 120 |
+| Wilma Redding | Female |  | 120 |
 | Priest Ronson | Female |  | 123 |
 | Priest Sollwyn | Male | Vampire | 124 |
 | Archbishop Lynch | Female |  | 140 |
+| Eaglecrest Ghosts |  | Ghost | 125 |
 
 ## Orc
 
