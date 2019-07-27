@@ -80,6 +80,7 @@ Generally much shorter than average.
 | Blacksmith | Male |  | 93 |
 | Bob Tintop | Female |  | 87 |
 | Torian Tintop | Male |  | 92 |
+| Gildo Cleftbeard | Male |  | 96 |
 
 ## Cyclops
 
@@ -90,6 +91,14 @@ Generally much taller than average.
 | Character Name | Gender | Subspecies | Height (px) |
 | --- | --- | --- | --- |
 | Galuthel the Trap Mechanic | Female |  | 164 |
+
+## Wolf
+
+Similar to a tall human plus ears.
+
+| Character Name | Gender | Subspecies | Height (px) |
+| --- | --- | --- | --- |
+| Alchemist Tamtam | Female |  | 127 |
 
 ## Goblin
 
