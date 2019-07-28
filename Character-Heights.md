@@ -80,7 +80,7 @@ Generally much shorter than average.
 | Blacksmith | Male |  | 93 |
 | Bob Tintop | Female |  |  |
 | Torian Tintop | Male |  |  |
-| Gildo Cleftbeard | Male |  | 104 |
+| Gildo Cleftbeard | Male |  | 109 |
 
 ## Cyclops
 
