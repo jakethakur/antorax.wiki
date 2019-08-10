@@ -115,10 +115,7 @@ questRequirement: "Learning to Fish I",
 ```javascript
 startRewards: {
 	items: [
-		Items.currency[2],
-	],
-	itemQuantities: [
-		3,
+		{item: Items.bag[2],}, // 1 logging sack
 	],
 },
 			
@@ -126,7 +123,6 @@ rewards: {
 	xp: 30,
 	items: [
 		{item: Items.currency[2], quantity: 2,}, // 2 gold
-		{item: Items.bag[2],}, // 1 logging sack
 	],
 	reputation: {
 		eaglecrestLoggingCamp: 50,
