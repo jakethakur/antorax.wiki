@@ -123,26 +123,21 @@ startRewards: {
 },
 			
 rewards: {
-	xp: 10,
+	xp: 30,
 	items: [
-		Items.currency[2],
-		Items.boots[2],
-	],
-	itemQuantities: [
-		5,
-		1,
+		{item: Items.currency[2], quantity: 2,}, // 2 gold
+		{item: Items.bag[2],}, // 1 logging sack
 	],
 	reputation: {
-		eaglecrestLoggingCamp: 6,
+		eaglecrestLoggingCamp: 50,
 	},
 },
 ```
 
-All of the properties of the objects are mandatory, though it is strongly recommended that you include at least a small XP reward for all quests in **rewards**.
+None of the properties of the objects are mandatory, though it is strongly recommended that you include at least a small XP reward for all quests in **rewards**.
 
 * **xp** is the amount of XP to be given.
-* **items** is an array containing each reward to be given, as a reference to their itemdata.js item. Any rewards that aren't XP or status effects are in itemdata.js.
-* **itemQuantities** is an array that contains the quantity of their respective item in the **items** array to be given. This array should always be the same length as **items**.
+* **items** is an array of objects containing each reward to be given, the first property, "item", is a reference to their itemdata.js item and the second property, "quantity", is the number of that item to given.
 * **reputation** is an object where each of the keys contains a reputation name, with the property being the amount of reputation to be gained (or negative for lost). This is not shown in quest start or quest finish DOMs, but is announced in chat when you finish the quest instead.
 
 ## onQuestStart and onQuestFinish
