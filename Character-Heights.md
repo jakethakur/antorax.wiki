@@ -37,6 +37,7 @@ Generally average in height.
 | Priest Sollwyn | Male | Vampire | 124 |
 | Archbishop Lynch | Female |  | 140 |
 | Eaglecrest Ghosts |  | Ghost | 125 |
+| Shopkeeper Barda | Female |  | 115 |
 
 ## Orc
 
