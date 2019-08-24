@@ -13,7 +13,11 @@ quests: {
 	completedQuestArray: [],
 	canBeFinishedArray: [],
 
-	npcProgress: {},
+	npcProgress: {
+		eaglecrestLoggingCamp: [],
+		tavern: [],
+		fishing: [],
+	},
 	questProgress: {},
 	questLastFinished: {
 		eaglecrestLoggingCamp: [],
@@ -27,7 +31,7 @@ quests: {
 
 * **activeQuestArray**, **possibleQuestArray**, **completedQuestArray** and **canBeFinishedArray** are all arrays of strings containing the names of all quests which have a status of active, possible, completed or canBeFinished respectively.
 
-* **npcProgress** is an object containing information about how many NPCs a player has spoken to for each quest. The key names are the quest area followed by the quest id and the values are integers representing the number of NPCs that the player has spoken to in that quest, for example ```js loggingCamp24: 3```.
+* **npcProgress** is an object containing an array of integers for each quest area. The number of NPCs the player has spoken to for that quest is saved as an integer in the quest area array with the same id as the quest id.
 
 * **questProgress** is an object containing any other miscellaneous information that is needed to save the players progress in a quest. The key names and values can be set to anything.
 
