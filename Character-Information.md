@@ -81,8 +81,8 @@ Generally much shorter than average.
 | Gregor Goldenbrew | Male |  | 90 |  |
 | Eaglecrest Banker | Male |  | 98 |  |
 | Valdan the Blacksmith | Male |  | 93 |  |
-| Nessy Tintop | Female |  | 91 | 135 |
-| Torian Tintop | Male |  | 94 | 130 |
+| Nessy Tintop | Female |  | 98 | 135 |
+| Torian Tintop | Male |  | 107 | 130 |
 | Gildo Cleftbeard | Male |  | 109 | 123 |
 
 ## Cyclops
