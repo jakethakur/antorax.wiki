@@ -190,6 +190,17 @@ _A code comment is useful to have to make it clear where the teleport is going t
 
 _areaTeleports that are situated at the end of an area's tilemap are often slightly offscreen, so happen as the player begins to walk offscreen._
 
+## villagerData
+
+TBD
+
+A rough way to figure out villager boundaries:
+
+x: 60 * number of forbidden tiles at left + 39
+y: 60 * number of forbidden tiles at top - 40
+width: 60 * number of tiles villager is allowed in - 78
+height: 60 * number of tiles villager is allowed in - 88
+
 ## NPCs
 
 **NPCs** is an array of objects. Each of those objects contains a different NPC that is loaded in for that area.
