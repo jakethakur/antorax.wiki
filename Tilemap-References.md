@@ -1,15 +1,9 @@
 # areadata.ja
 
-**Logs**
+**Logs**: Nilbog InteractWithTile
 
-Nilbog InteractWithTile
-
-**Snowy rocks**
-
-Nilbog, Logging Camp and Fisher's Valley interactWithTile
+**Snowy rocks**: Nilbog, Logging Camp and Fisher's Valley interactWithTile
 
 # questdata.js
 
-**Tavern floor**
-
-Cleaning the Floor onQuestStart
+**Tavern floor**: Cleaning the Floor onQuestStart
