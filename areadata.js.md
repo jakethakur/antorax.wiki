@@ -192,17 +192,32 @@ _areaTeleports that are situated at the end of an area's tilemap are often sligh
 
 ## villagerData
 
-TBD
+```js
+villagerData: {
+	minPeople: 0,
+	maxPeople: 3,
+	locations: [
+		{
+			x: 39,
+			y: 200,
+			width: 642,
+			height: 872,
+		},
+	},
+},
+```
+
+* **minPeople** is the minimum number of villagers that can be seen in that area at one time.
+
+* **maxPeople** is the maximum number of villagers that can be seen in that area at one time.
+
+* **locations** is an array of objects with properties x, y, width, and height. Each of these objects is a square inside which the villagers can walk around.
 
 A rough way to figure out villager boundaries:
-
-x: 60 * number of forbidden tiles at left + 39
-
-y: 60 * number of forbidden tiles at top - 40
-
-width: 60 * number of tiles villager is allowed in - 78
-
-height: 60 * number of tiles villager is allowed in - 88
+* x: 60 * number of forbidden tiles at left + 39
+* y: 60 * number of forbidden tiles at top - 40
+* width: 60 * number of tiles villager is allowed in - 78
+* height: 60 * number of tiles villager is allowed in - 88
 
 ## NPCs
 
