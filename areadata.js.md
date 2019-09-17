@@ -197,8 +197,11 @@ TBD
 A rough way to figure out villager boundaries:
 
 x: 60 * number of forbidden tiles at left + 39
+
 y: 60 * number of forbidden tiles at top - 40
+
 width: 60 * number of tiles villager is allowed in - 78
+
 height: 60 * number of tiles villager is allowed in - 88
 
 ## NPCs
