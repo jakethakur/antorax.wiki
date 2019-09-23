@@ -3,7 +3,8 @@
 * Add the stat to **Player.stats** in **savedata.js**.
 * Add the stat to **Dom.inventory.stats** in **dom.js**.
 * Add the stat to **Dom.inventory.displayIdentification** in **dom.js**.
-* Copy **Dom.inventory.stats** from **dom.js** to **Stats** in **archeology/dom.js**.
+* Copy **Dom.inventory.stats** from **dom.js** to **Stats** in **archaeology/dom.js**.
+* Add the stat to a class in **main.js**.
 * Add the stat information to the character stats table below.
 * Add the stat information to **StatsInfo** in **archaeology/dom.js**.
 
