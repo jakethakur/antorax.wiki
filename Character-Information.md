@@ -40,6 +40,7 @@ Generally average in height.
 | Eaglecrest Ghosts |  | Ghost | 125 |  |
 | Shopkeeper Barda | Female |  | 115 |  |
 | Alfonso Murbry | Male |  | 118 | 138 |
+| Statue of Marshall Sheridan (boss) | Male | Statue | 150 | 70 |
 
 ## Orc
 
@@ -119,6 +120,7 @@ Generally much shorter than average. (depends on species)
 | Goblin Crusader |  | Nilbog | 98 | 65 |
 | The Goblin King | Male | Nilbog | 150 | 60 |
 | Item Buyer Nhkghghh | Male | Weirwood | 114 |  |
+| Barebones Nkkja | Female | Nilbog | 100 | tbc |
 
 ## Training Dummy
 
