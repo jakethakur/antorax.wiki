@@ -1,4 +1,4 @@
-`function Random (minimum, maximum) {
+``function Random (minimum, maximum) {
     return Math.floor((Math.random() * (maximum - minimum + 1)) + minimum);
 }
 
@@ -47,4 +47,4 @@ for (let y = 30; y < 6000; y += yIncrement)
 	}
 	yIncrement = Random(40, 700);
 }
-`
+``
